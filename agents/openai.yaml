@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transcript to Proposal"
+  short_description: "Turn a client call transcript into a proposal"
+  default_prompt: "Use $transcript-to-proposal to turn this call transcript into a commercial proposal."
